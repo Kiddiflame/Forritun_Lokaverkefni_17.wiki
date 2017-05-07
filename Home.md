@@ -8,4 +8,4 @@
 
 2017, Maí 5: Kláraði að setja upp stokkanna, byrjaði að setja upp leikinn og gerði mjög stórt brot af því. Vann í main klasanum og gerði AI forrit og stokkunar forrit fyrir leikinn
 
-2017, Maí 6: Kláraði að setja stokkanna upp, setti upp arrays og leikjareglurnar, debuggaði og kom leikinum í spilanlegt ástand.
+2017, Maí 6: Kláraði að setja stokkanna upp, setti upp arrays og leikjareglurnar, debuggaði og kom leikinum í spilanlegt form
